@@ -1,0 +1,4 @@
+repository "testone@tj_a_tong0213@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
